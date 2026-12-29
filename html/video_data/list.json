@@ -1,0 +1,24 @@
+[
+  {
+    "title": "BigBuckBunny",
+    "filename": "videos/files/BigBuckBunny.mp4",
+    "author": "Blender Foundation",
+    "description": "A funny short film about a big bunny.",
+    "duration": "10:34",
+    "tags": ["fun", "animated", "shortfilm"],
+    "skipmarks": [],
+    "thumbnail": "videos/thumbnail/BigBuckBunny.jpg",
+    "subtitles": "videos/subtitle/BigBuckBunny.vtt"
+  },
+  {
+    "title": "Lost Adventures",
+    "filename": "videos/files/LostAdventures.mp4",
+    "author": "LoStudio",
+    "description": "Trailer for the in-game universe.",
+    "duration": "02:12",
+    "tags": ["trailer", "adventure"],
+    "skipmarks": [],
+    "thumbnail": null,
+    "subtitles": null
+  }
+]
