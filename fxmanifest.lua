@@ -1,5 +1,7 @@
 fx_version 'cerulean'
 game 'gta5'
+-- NPWD loads this app inside its own NUI, so Enhanced strict mode would block the callbacks.
+nui_callback_strict_mode 'false'
 
 name 'npwd_lostube'
 description 'LostUbe video player as NPWD phone app'
