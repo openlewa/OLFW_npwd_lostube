@@ -4,6 +4,7 @@ game 'gta5'
 nui_callback_strict_mode 'false'
 
 name 'npwd_lostube'
+author 'openlewa'
 description 'LostUbe video player as NPWD phone app'
 version '1.0.0'
 lua54 'yes'
